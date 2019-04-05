@@ -1,6 +1,10 @@
 # ResizeImage wiki!
 
-[![Vapor](https://user-images.githubusercontent.com/1742140/43014701-5ad8f7de-8c4d-11e8-86d2-4db3d71581aa.png)](http://vapor.team)
+<p align="center">
+    <img src="https://avatars3.githubusercontent.com/u/17364220?s=400&v=4" width="320" alt="Vapor">
+    <br>
+    <br>
+</p>
 
 
 ## How to use ResizeImage API?
